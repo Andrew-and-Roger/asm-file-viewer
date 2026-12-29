@@ -29,3 +29,4 @@ The program opens a text file `TEST.TXT`, determines its actual size, reads the 
 TASM LAB2.ASM
 TLINK LAB2.OBJ
 LAB2.EXE
+![Result](image.png)
